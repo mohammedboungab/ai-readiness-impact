@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
+.streamlit/secrets.toml
+local_private/
+.env
+.env.*
+*.pem
+*.key
