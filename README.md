@@ -1,5 +1,7 @@
 # AI Readiness & Impact
 
+**[Tester la démonstration en ligne](https://ai-readiness-impact.streamlit.app/)** — accès public, sans installation ni création de compte.
+
 **Du besoin métier au pilote IA responsable.** Initiative personnelle consacrée à la transformation numérique, à l'adoption de l'IA et au numérique responsable. Ce prototype aide les PME à explorer leur maturité, à identifier leurs besoins métiers et à préparer un pilote encadré.
 
 ![Tableau de bord du prototype](portfolio/01_tableau_de_bord.jpg)
@@ -38,6 +40,8 @@ Pour reproduire exactement les versions vérifiées, utiliser `requirements-lock
 Choisir Comptoir Azur dans la barre latérale, puis ouvrir le questionnaire. Parcourir Maturité, Priorisation et Feuille de route. Modifier une note dans le tableau pour voir le classement évoluer. Choisir la piste à retenir, puis télécharger le PDF dans « IA responsable & rapport ».
 
 Les autres profils illustrent des niveaux contrastés. Aucun besoin sélectionné entraîne un message de découverte, sans recommandation forcée. L'effectif contextualise le projet sans pénaliser une petite entreprise.
+
+La démonstration est hébergée gratuitement sur Streamlit Community Cloud. Un délai de démarrage peut être nécessaire après une période d'inactivité. Les réponses ne sont pas conservées entre les sessions ; télécharger le rapport avant de quitter.
 
 ## Méthodologie v1
 
